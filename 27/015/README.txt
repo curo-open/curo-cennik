@@ -8,10 +8,10 @@ Autor: curo.sk
 ┌───────────────────┬──────────────────────────────┐
 │ Názov a hodnota   │ Popis                        │
 ├───────────────────┼──────────────────────────────┤
-│ CB = 0.034        │ Cena bodu                    │
-│ CBO = 0.0305      │ Cena bodu ostatné ŠAS výkony │
-│ CBP = 0.0455      │ Cena bodu preventívne výkony │
-│ CBSVALZ = 0.00973 │ Cena bodu SVaLZ              │
+│ CB = 0.0353       │ Cena bodu                    │
+│ CBO = 0.04        │ Cena bodu ostatné ŠAS výkony │
+│ CBSVALZ = 0.01083 │ Cena bodu SVaLZ              │
+│ CBE = 0.035       │ Cena bodu el. výkony         │
 │ LIMIT = 0         │ Limit                        │
 └───────────────────┴──────────────────────────────┘
 
@@ -26,10 +26,13 @@ Autor: curo.sk
 ┌─────────────────┬───────────────────────────┬───────────────────────────────────────────────┬──────────────────────────────────────────────────────────────┐
 │   Premenná cena │ Vzorec                    │ Popis                                         │ Podmienka                                                    │
 ├─────────────────┼───────────────────────────┼───────────────────────────────────────────────┼──────────────────────────────────────────────────────────────┤
-│          0.0224 │ vv.bodyCelkom*cena        │ ŠAS                                           │ vv.kod in ['65']                                             │
+│            null │ vv.bodyCelkom*CBO         │ ŠAS                                           │ vv.kod in ['60']                                             │
+│            null │ vv.bodyCelkom*CBO         │ ŠAS                                           │ vv.kod in ['62']                                             │
+│            null │ vv.bodyCelkom*CBO         │ ŠAS                                           │ vv.kod in ['63']                                             │
+│            null │ vv.bodyCelkom*CBO         │ ŠAS                                           │ vv.kod in ['65']                                             │
+│            null │ vv.bodyCelkom*CBE         │ ŠAS el. výkony                                │ vv.kod in ['1b','1c','70']                                   │
 │        0.006666 │ vv.bodyCelkom*cena        │ ŠAS                                           │ vv.kod in ['15d']                                            │
-│        0.012083 │ vv.bodyCelkom*cena        │ Vykony 60,62,63                               │ vv.kod in ['5793','5794','5795']                             │
-│          0.0026 │ vv.bodyCelkom*cena        │ Vykony 5793,5794,5795                         │ vv.kod in ['5793','5794','5795']                             │
+│          0.2586 │ vv.bodyCelkom*cena        │ Vykony 5793,5794,5795                         │ vv.kod in ['5793','5794','5795']                             │
 │           0.022 │ vv.bodyCelkom*cena        │ ŠAS                                           │ p.typ in ['BE','CU','EU']                                    │
 │            null │ vv.bodyCelkom*CBSVALZ     │ SVALZ výkony                                  │ vv.typ=='SVaLZ'                                              │
 │            null │ vv.bodyCelkom*CB          │ ŠAS                                           │ vv.typ!='SVaLZ'                                              │
@@ -42,9 +45,11 @@ Autor: curo.sk
 │     Počet bodov │ Kódy výkonov                                                                                              │ Podmienka                 │
 ├─────────────────┼───────────────────────────────────────────────────────────────────────────────────────────────────────────┼───────────────────────────┤
 │             420 │ 60                                                                                                        │                           │
-│             210 │ 62                                                                                                        │                           │
-│             150 │ 65                                                                                                        │                           │
-│             150 │ 67                                                                                                        │                           │
+│             270 │ 62                                                                                                        │                           │
+│             210 │ 63                                                                                                        │                           │
+│             200 │ 65                                                                                                        │                           │
+│             320 │ 66                                                                                                        │                           │
+│             200 │ 67                                                                                                        │                           │
 │              40 │ 70                                                                                                        │                           │
 │            3292 │ 741                                                                                                       │                           │
 │             160 │ 1b                                                                                                        │                           │
