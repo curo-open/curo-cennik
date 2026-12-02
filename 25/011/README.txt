@@ -36,7 +36,6 @@ Autor: curo.sk
 │            null │ vv.bodyCelkom*CB          │ ŠAS                                           │ vv.kod in ['60']                                             │
 │            null │ vv.bodyCelkom*CB          │ ŠAS                                           │ vv.kod in ['62']                                             │
 │            null │ vv.bodyCelkom*CB          │ ŠAS                                           │ vv.kod in ['63']                                             │
-│            null │ vv.bodyCelkom*CBSVALZP    │ ŠAS                                           │ vv.kod in ['5331']                                           │
 │            null │ vv.bodyCelkom*CB          │ Výkony 3130, 3135, 3215                       │ vv.kod in ['3130','3135','3215']                             │
 │            null │ vv.bodyCelkom*CBSVALZP    │ USG vyšetrenie kĺbov, svalov a mäkkých tkanív │ vv.kod in ['5312']                                           │
 │                 │                           │ - 5312                                        │                                                              │
