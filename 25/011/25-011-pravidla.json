@@ -82,6 +82,13 @@
 			"instruction": null
 		},
 		{
+			"label": "ŠAS",
+			"if": "vv.kod in ['5331']",
+			"value": null,
+			"calc": "vv.bodyCelkom*CBSVALZP",
+			"instruction": null
+		},
+		{
 			"label": "Výkony 3130, 3135, 3215",
 			"if": "vv.kod in ['3130','3135','3215']",
 			"value": null,
