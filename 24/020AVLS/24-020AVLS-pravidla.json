@@ -173,56 +173,56 @@
 			"label": "Odber krvi venepunkciou",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['250a']",
 			"value": 0.028704,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
 			"label": "Odber krvi",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['250b']",
 			"value": 0.028704,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
 			"label": "Moč chemicky",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3525']",
 			"value": 0.009718,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
 			"label": "FW",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3592']",
 			"value": 0.009718,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
 			"label": "Očkovanie",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['252b']",
 			"value": 0.0945,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
 			"label": "Krvný obraz",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3784']",
 			"value": 0.009718,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
 			"label": "Glukóza",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3671']",
 			"value": 0.009718,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
 			"label": "GMT",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3693']",
 			"value": 0.009718,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
@@ -236,35 +236,35 @@
 			"label": "Triglyceridy",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3677a']",
 			"value": 0.009718,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
 			"label": "Kreatinín",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3679']",
 			"value": 0.009718,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
 			"label": "Hrudné orgány - RTG plúc",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['5051']",
 			"value": 0.009718,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
 			"label": "EKG",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['5702']",
 			"value": 0.009718,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
 			"label": "Zhodnotenie výsledkov a záver",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['15b']",
 			"value": 0.028704,
-			"calc": "vv.pocet*cena",
+			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},
 		{
@@ -561,12 +561,6 @@
 			{
 				"cond": "",
 				"value": 210
-			}
-		],
-		"160R": [
-			{
-				"cond": "",
-				"value": 390
 			}
 		]
 	},
