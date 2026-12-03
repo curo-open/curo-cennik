@@ -310,6 +310,62 @@
 			"instruction": null
 		},
 		{
+			"label": "Skríningový antigénový test SARS-CoV-2",
+			"if": "vv.kod in ['629a']",
+			"value": 5.2,
+			"calc": "vv.pocet*cena",
+			"instruction": null
+		},
+		{
+			"label": "Skríningový antigénový test SARS-CoV-2 imunofluorerscenčnou metódou",
+			"if": "vv.kod in ['629b']",
+			"value": 10.2,
+			"calc": "vv.pocet*cena",
+			"instruction": null
+		},
+		{
+			"label": "Stanovenie D-diméru",
+			"if": "vv.kod in ['3860']",
+			"value": 8.98,
+			"calc": "vv.pocet*cena",
+			"instruction": null
+		},
+		{
+			"label": "Stanovenie Troponínu",
+			"if": "vv.kod in ['4485']",
+			"value": 11.6,
+			"calc": "vv.pocet*cena",
+			"instruction": null
+		},
+		{
+			"label": "N-terminálny fragment (NT-pro BNP)",
+			"if": "vv.kod in ['44418']",
+			"value": 19.78,
+			"calc": "vv.pocet*cena",
+			"instruction": null
+		},
+		{
+			"label": "USG POCUS",
+			"if": "vv.kod in ['5301']",
+			"value": 4.38,
+			"calc": "vv.pocet*cena",
+			"instruction": null
+		},
+		{
+			"label": "MoCA test",
+			"if": "vv.kod in ['163']",
+			"value": 6.78,
+			"calc": "vv.pocet*cena",
+			"instruction": null
+		},
+		{
+			"label": "Delegovaný odber krvi  (vv. 250D)",
+			"if": "vv.kod in ['250D','250d']",
+			"value": 2,
+			"calc": "vv.pocet*cena",
+			"instruction": null
+		},
+		{
 			"label": "Komplexné vyšetrenie",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['160']",
 			"value": 0.0882,
@@ -411,62 +467,6 @@
 			"label": "Zhodnotenie výsledkov a záver",
 			"if": "vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['15b']",
 			"value": 0.028704,
-			"calc": "vv.pocet*cena",
-			"instruction": null
-		},
-		{
-			"label": "Skríningový antigénový test SARS-CoV-2",
-			"if": "vv.kod in ['629a']",
-			"value": 5.2,
-			"calc": "vv.pocet*cena",
-			"instruction": null
-		},
-		{
-			"label": "Skríningový antigénový test SARS-CoV-2 imunofluorerscenčnou metódou",
-			"if": "vv.kod in ['629b']",
-			"value": 10.2,
-			"calc": "vv.pocet*cena",
-			"instruction": null
-		},
-		{
-			"label": "Stanovenie D-diméru",
-			"if": "vv.kod in ['3860']",
-			"value": 8.98,
-			"calc": "vv.pocet*cena",
-			"instruction": null
-		},
-		{
-			"label": "Stanovenie Troponínu",
-			"if": "vv.kod in ['4485']",
-			"value": 11.6,
-			"calc": "vv.pocet*cena",
-			"instruction": null
-		},
-		{
-			"label": "N-terminálny fragment (NT-pro BNP)",
-			"if": "vv.kod in ['44418']",
-			"value": 19.78,
-			"calc": "vv.pocet*cena",
-			"instruction": null
-		},
-		{
-			"label": "USG POCUS",
-			"if": "vv.kod in ['5301']",
-			"value": 4.38,
-			"calc": "vv.pocet*cena",
-			"instruction": null
-		},
-		{
-			"label": "MoCA test",
-			"if": "vv.kod in ['163']",
-			"value": 6.78,
-			"calc": "vv.pocet*cena",
-			"instruction": null
-		},
-		{
-			"label": "Delegovaný odber krvi  (vv. 250D)",
-			"if": "vv.kod in ['250D','250d']",
-			"value": 2,
 			"calc": "vv.pocet*cena",
 			"instruction": null
 		},
