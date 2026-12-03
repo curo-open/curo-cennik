@@ -48,6 +48,21 @@ Autor: curo.sk
 │            null │ vv.bodyCelkom*CBEU        │ Nekapitovaný - iné ako SVALZ                  │ !p.kapitacia && p.typ in ['BE','CU'] && vv.typ!='SVaLZ'      │
 │         0.00973 │ vv.bodyCelkom*cena        │ Nekapitovaný - Neodkladna statostlivost       │ !p.kapitacia && d.od|ma('jeNeodkladna') && vv.typ=='SVaLZ'   │
 │          0.0339 │ vv.bodyCelkom*cena        │ Nekapitovaný - Neodkladna statostlivost       │ !p.kapitacia && d.od|ma('jeNeodkladna') && vv.typ!='SVaLZ'   │
+│          0.0882 │ vv.pocet*390*cena         │ Komplexné vyšetrenie                          │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['160']        │
+│        0.028704 │ vv.pocet*cena             │ Odber krvi venepunkciou                       │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['250a']       │
+│        0.028704 │ vv.pocet*cena             │ Odber krvi                                    │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['250b']       │
+│        0.009718 │ vv.pocet*cena             │ Moč chemicky                                  │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3525']       │
+│        0.009718 │ vv.pocet*cena             │ FW                                            │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3592']       │
+│          0.0945 │ vv.pocet*cena             │ Očkovanie                                     │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['252b']       │
+│        0.009718 │ vv.pocet*cena             │ Krvný obraz                                   │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3784']       │
+│        0.009718 │ vv.pocet*cena             │ Glukóza                                       │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3671']       │
+│        0.009718 │ vv.pocet*cena             │ GMT                                           │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3693']       │
+│        0.009718 │ vv.pocet*180*cena         │ Cholesterol                                   │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3674']       │
+│        0.009718 │ vv.pocet*cena             │ Triglyceridy                                  │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3677a']      │
+│        0.009718 │ vv.pocet*cena             │ Kreatinín                                     │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3679']       │
+│        0.009718 │ vv.pocet*cena             │ Hrudné orgány - RTG plúc                      │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['5051']       │
+│        0.009718 │ vv.pocet*cena             │ EKG                                           │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['5702']       │
+│        0.028704 │ vv.pocet*cena             │ Zhodnotenie výsledkov a záver                 │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['15b']        │
 │           0.027 │ vv.bodyCelkom*cena        │ Výkon 1b                                      │ vv.kod in ['1b']                                             │
 │           0.027 │ vv.bodyCelkom*cena        │ Výkon 11a                                     │ vv.kod in ['11a']                                            │
 │            null │ vv.bodyCelkom*CB          │ Výkon 64                                      │ vv.kod in ['64']                                             │
@@ -79,21 +94,6 @@ Autor: curo.sk
 │            4.38 │ vv.pocet*cena             │ USG POCUS                                     │ vv.kod in ['5301']                                           │
 │            6.78 │ vv.pocet*cena             │ MoCA test                                     │ vv.kod in ['163']                                            │
 │               2 │ vv.pocet*cena             │ Delegovaný odber krvi  (vv. 250D)             │ vv.kod in ['250D','250d']                                    │
-│          0.0882 │ vv.pocet*390*cena         │ Komplexné vyšetrenie                          │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['160']        │
-│        0.028704 │ vv.pocet*cena             │ Odber krvi venepunkciou                       │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['250a']       │
-│        0.028704 │ vv.pocet*cena             │ Odber krvi                                    │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['250b']       │
-│        0.009718 │ vv.pocet*cena             │ Moč chemicky                                  │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3525']       │
-│        0.009718 │ vv.pocet*cena             │ FW                                            │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3592']       │
-│          0.0945 │ vv.pocet*cena             │ Očkovanie                                     │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['252b']       │
-│        0.009718 │ vv.pocet*cena             │ Krvný obraz                                   │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3784']       │
-│        0.009718 │ vv.pocet*cena             │ Glukóza                                       │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3671']       │
-│        0.009718 │ vv.pocet*cena             │ GMT                                           │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3693']       │
-│        0.009718 │ vv.pocet*180*cena         │ Cholesterol                                   │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3674']       │
-│        0.009718 │ vv.pocet*cena             │ Triglyceridy                                  │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3677a']      │
-│        0.009718 │ vv.pocet*cena             │ Kreatinín                                     │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['3679']       │
-│        0.009718 │ vv.pocet*cena             │ Hrudné orgány - RTG plúc                      │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['5051']       │
-│        0.009718 │ vv.pocet*cena             │ EKG                                           │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['5702']       │
-│        0.028704 │ vv.pocet*cena             │ Zhodnotenie výsledkov a záver                 │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['15b']        │
 │            null │ AGTC                      │ Pripočitateľné položky                        │ vv.kod=='AGTC'                                               │
 │            null │ PP50                      │ Pripočitateľné položky                        │ vv.kod=='PP50'                                               │
 │            null │ FOB                       │ Pripočitateľné položky                        │ vv.kod=='FOB'                                                │
