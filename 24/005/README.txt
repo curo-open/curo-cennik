@@ -29,6 +29,8 @@ Autor: curo.sk
 │            null │ vv.bodyCelkom*CB          │ Výkon 60;62;63                                │ vv.kod in ['60','62','63']                                   │
 │            null │ vv.bodyCelkom*CB          │ Výkon 820;821;822;825;841                     │ vv.kod in ['820','821','822','825','841','847']              │
 │            null │ vv.bodyCelkom*CB          │ Výkon 899                                     │ vv.kod in ['899']                                            │
+│              60 │ vv.pocet*cena             │ Jeden ošetrovací deň v stacionári - výkon 889 │ vv.kod in ['8899']                                           │
+│                 │                           │ 9                                             │                                                              │
 │            null │ vv.bodyCelkom*CBE         │ Telemedicína                                  │ vv.kod in ['1b','1c','11a','70']                             │
 │            null │ AKUT                      │ Pripočitateľné položky                        │ vv.kod=='AKUT'                                               │
 │            null │ vv.bodyCelkom*CB          │ Výkony - Bezdomovec, Cudzinec, EU             │ p.typ in ['BE','CU','EU']                                    │

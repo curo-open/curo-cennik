@@ -45,6 +45,13 @@
 			"instruction": null
 		},
 		{
+			"label": "Jeden ošetrovací deň v stacionári - výkon 8899",
+			"if": "vv.kod in ['8899']",
+			"value": 60,
+			"calc": "vv.pocet*cena",
+			"instruction": null
+		},
+		{
 			"label": "Telemedicína",
 			"if": "vv.kod in ['1b','1c','11a','70']",
 			"value": null,
