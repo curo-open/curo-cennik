@@ -87,16 +87,16 @@ Autor: curo.sk
 │            8.98 │ vv.pocet*cena             │ Stanovenie D-diméru                           │ vv.kod in ['3860']                                           │
 │            11.6 │ vv.pocet*cena             │ Stanovenie Troponínu                          │ vv.kod in ['4485']                                           │
 │           19.78 │ vv.pocet*cena             │ N-terminálny fragment (NT-pro BNP)            │ vv.kod in ['44418']                                          │
-│            0.08 │ vv.bodyCelkom*cena        │ Špecializovaná zdravotná starostlivosť pre po │ vv.diagnoza in ['Z06.0,Z17.0']        && vv.kod in ['160R']  │
+│            0.08 │ vv.bodyCelkom*cena        │ Špecializovaná zdravotná starostlivosť pre po │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['160R']       │
 │                 │                           │ jicajtov, hasičov a záchranárov - PP  (vv. 16 │                                                              │
 │                 │                           │ 0R)                                           │                                                              │
-│        0.009574 │ vv.bodyCelkom*cena        │ Špecializovaná zdravotná starostlivosť pre po │ vv.diagnoza in ['Z06.0,Z17.0']        && vv.kod in ['5702R'] │
+│        0.009574 │ vv.bodyCelkom*cena        │ Špecializovaná zdravotná starostlivosť pre po │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['5702R']      │
 │                 │                           │ jicajtov, hasičov a záchranárov - EKG  (vv. 5 │                                                              │
 │                 │                           │ 702R)                                         │                                                              │
-│           0.065 │ vv.bodyCelkom*cena        │ Špecializovaná zdravotná starostlivosť pre po │ vv.diagnoza in ['Z06.0,Z17.0']        && vv.kod in ['250BR', │
-│                 │                           │ jicajtov, hasičov a záchranárov               │ '3525R','3592R','252BR','3784R','3671R','3679R','3693R','369 │
-│                 │                           │                                               │ 2R','3674AR','3677AR','5051R','FotoR','PACSR','1227R','1205R │
-│                 │                           │                                               │ ','15BR','5766R','4H00001','5708R','1255R','1544AR','1591R'] │
+│           0.065 │ vv.bodyCelkom*cena        │ Špecializovaná zdravotná starostlivosť pre po │ vv.diagnoza in ['Z06.0','Z17.0'] && vv.kod in ['250BR','3525 │
+│                 │                           │ jicajtov, hasičov a záchranárov               │ R','3592R','252BR','3784R','3671R','3679R','3693R','3692R',' │
+│                 │                           │                                               │ 3674AR','3677AR','5051R','FotoR','PACSR','1227R','1205R','15 │
+│                 │                           │                                               │ BR','5766R','4H00001','5708R','1255R','1544AR','1591R']      │
 │             5.2 │ vv.pocet*cena             │ Skríningový antigénový test SARS-CoV-2  (vv.  │ vv.kod in ['629a']                                           │
 │                 │                           │ 629a)                                         │                                                              │
 │              10 │ vv.pocet*cena             │ Skríningový antigénový test SARS-CoV-2 imunof │ vv.kod in ['629b']                                           │
