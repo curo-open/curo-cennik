@@ -12,7 +12,6 @@ Autor: curo.sk
 │ IPP2 = 2.39           │ IPP2                │
 │ IPP3 = 4.04           │ IPP3                │
 │ IPP4 = 7.04           │ IPP4                │
-│ IPPD = 5              │ IPPD                │
 │ LIMIT = 0             │ Limit               │
 │ CB = 0.03731          │ Cena bodu           │
 │ CBSVALZ = 0.009159    │ Cena bodu SVaLZ     │
@@ -51,7 +50,6 @@ Autor: curo.sk
 │            null │ IPP2                      │ Pripočitateľné položky                        │ vv.kod=='IPP2'                                               │
 │            null │ IPP3                      │ Pripočitateľné položky                        │ vv.kod=='IPP3'                                               │
 │            null │ IPP4                      │ Pripočitateľné položky                        │ vv.kod=='IPP4'                                               │
-│            null │ IPPD                      │ Pripočitateľné položky                        │ vv.kod=='IPPD'                                               │
 │            null │ vv.bodyCelkom*CB          │ ŠAS                                           │ p.typ in ['BE','CU','EU']                                    │
 │            null │ vv.bodyCelkom*CBSVALZ     │ SVALZ výkony                                  │ vv.typ=='SVaLZ'                                              │
 │            null │ vv.bodyCelkom*CB          │ ŠAS                                           │ vv.typ!='SVaLZ'                                              │

@@ -135,28 +135,28 @@
 		},
 		{
 			"label": "Nekapitovaný - SVALZ výkon",
-			"if": "!p.kapitacia && vv.jeSVaZL",
+			"if": "!p.kapitacia && vv.typ=='SVaLZ'",
 			"value": null,
 			"calc": "vv.bodyCelkom*CBSVALZ",
 			"instruction": null
 		},
 		{
 			"label": "Nekapitovaný - iné ako SVALZ",
-			"if": "!p.kapitacia && !vv.jeSVaZL",
+			"if": "!p.kapitacia && vv.typ!='SVaLZ'",
 			"value": null,
 			"calc": "vv.bodyCelkom*CBEUNK",
 			"instruction": null
 		},
 		{
 			"label": "SVALZ výkon",
-			"if": "p.kapitacia && vv.jeSVaZL",
+			"if": "p.kapitacia && vv.typ=='SVaLZ'",
 			"value": null,
 			"calc": "vv.bodyCelkom*0",
 			"instruction": null
 		},
 		{
 			"label": "iné ako SVALZ",
-			"if": "p.kapitacia && !vv.jeSVaZL",
+			"if": "p.kapitacia && vv.typ!='SVaLZ'",
 			"value": null,
 			"calc": "vv.bodyCelkom*0",
 			"instruction": null

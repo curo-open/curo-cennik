@@ -45,13 +45,13 @@ Autor: curo.sk
 │            null │ vv.bodyCelkom*CB          │ Výkon 60, 63                                  │ vv.kod in ['60','63']                                        │
 │              20 │ vv.pocet*cena             │ Výkon 62a                                     │ vv.kod in ['62a']                                            │
 │            0.01 │ vv.bodyCelkom*cena        │ Nekapitovaný - SVALZ výkon a neodkladna       │ !p.kapitacia && d.od|ma('jeNeodkladna') && p.typ in ['EU'] & │
-│                 │                           │                                               │ & vv.jeSVaZL                                                 │
+│                 │                           │                                               │ & vv.typ=='SVaLZ'                                            │
 │          0.0349 │ vv.bodyCelkom*cena        │ Nekapitovaný - iné ako SVALZ a neodkladna     │ !p.kapitacia && d.od|ma('jeNeodkladna') && p.typ in ['EU'] & │
-│                 │                           │                                               │ & !vv.jeSVaZL                                                │
-│            null │ vv.bodyCelkom*CBSVALZ     │ Nekapitovaný - SVALZ výkon                    │ !p.kapitacia && vv.jeSVaZL                                   │
-│            null │ vv.bodyCelkom*CB          │ Nekapitovaný - iné ako SVALZ                  │ !p.kapitacia && !vv.jeSVaZL                                  │
-│            null │ vv.bodyCelkom*0           │ SVALZ výkon                                   │ p.kapitacia && vv.jeSVaZL                                    │
-│            null │ vv.bodyCelkom*0           │ iné ako SVALZ                                 │ p.kapitacia && !vv.jeSVaZL                                   │
+│                 │                           │                                               │ & vv.typ!='SVaLZ'                                            │
+│            null │ vv.bodyCelkom*CBSVALZ     │ Nekapitovaný - SVALZ výkon                    │ !p.kapitacia && vv.typ=='SVaLZ'                              │
+│            null │ vv.bodyCelkom*CB          │ Nekapitovaný - iné ako SVALZ                  │ !p.kapitacia && vv.typ!='SVaLZ'                              │
+│            null │ vv.bodyCelkom*0           │ SVALZ výkon                                   │ p.kapitacia && vv.typ=='SVaLZ'                               │
+│            null │ vv.bodyCelkom*0           │ iné ako SVALZ                                 │ p.kapitacia && vv.typ!='SVaLZ'                               │
 │            null │ vv.bodyCelkom*CB          │ Výkony                                        │ 1                                                            │
 └─────────────────┴───────────────────────────┴───────────────────────────────────────────────┴──────────────────────────────────────────────────────────────┘
 

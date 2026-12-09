@@ -32,7 +32,7 @@ Autor: curo.sk
 │            null │ vv.bodyCelkom*CB          │ Komunikácia v svetovom jazyku                 │ vv.kod in ['79a']                                            │
 │               0 │ vv.bodyCelkom*cena        │ Výkon 4571a                                   │ vv.kod in ['4571a']                                          │
 │          0.0055 │ vv.bodyCelkom*cena        │ Výkon 5330,5531,5332                          │ vv.kod in ['5330','5331','5332']                             │
-│            null │ vv.bodyCelkom*CBSVALZUSG  │ Výkon SVALZ USG                               │ vv.kod in ['5300','5301','5302','5303','5304','5307','5307a' │
+│            null │ vv.bodyCelkom*CBUSG       │ Výkon SVALZ USG                               │ vv.kod in ['5300','5301','5302','5303','5304','5307','5307a' │
 │                 │                           │                                               │ ,'5312','5315','5316']                                       │
 │            null │ vv.bodyCelkom*CB          │ Odstránenie sutury alebo stehov z veľkej rany │ vv.kod in ['2007']                                           │
 │            null │ vv.bodyCelkom*CB          │ Cirkulárny obväz hlavy, drieku                │ vv.kod in ['204']                                            │
@@ -70,8 +70,8 @@ Autor: curo.sk
 │           0.055 │ vv.bodyCelkom*cena        │ Výkony - iné ako SVALZ                        │ vv.kod in ['5330','5331','5332'] && vv.typ!='SVaLZ'          │
 │         0.02463 │ vv.bodyCelkom*cena        │ Výkony - iné ako SVALZ                        │ vv.kod in ['5793','5794','5795'] && vv.typ!='SVaLZ'          │
 │            null │ vv.bodyCelkom*CB          │ Výkony                                        │ 1                                                            │
-│            null │ vv.bodyCelkom*CBSVALZ     │ SVALZ výkon                                   │ vv.jeSVaZL                                                   │
-│            null │ vv.bodyCelkom*CB          │  Iné ako SVALZ                                │ !vv.jeSVaZL                                                  │
+│            null │ vv.bodyCelkom*CBSVALZ     │ SVALZ výkon                                   │ vv.typ=='SVaLZ'                                              │
+│            null │ vv.bodyCelkom*CB          │  Iné ako SVALZ                                │ vv.typ!='SVaLZ'                                              │
 │        0.038462 │ vv.bodyCelkom*cena        │ Výkon anestézie                               │ vv.kod in ['81','93']                                        │
 └─────────────────┴───────────────────────────┴───────────────────────────────────────────────┴──────────────────────────────────────────────────────────────┘
 

@@ -41,12 +41,12 @@ Autor: curo.sk
 │           0.026 │ vv.bodyCelkom*cena        │ Telemedicína                                  │ vv.kod in ['1b','1c','11a','70']                             │
 │            0.02 │ vv.bodyCelkom*cena        │ Výkony 5301,5304,5316,5807,5808,5809          │ vv.kod in ['5301','5304','5316','5807','5808','5809']        │
 │         0.00861 │ vv.bodyCelkom*cena        │ Nekapitovaný - SVALZ výkon                    │ !p.kapitacia && d.od|ma('jeNeodkladna') && p.typ in ['EU'] & │
-│                 │                           │                                               │ & vv.jeSVaZL                                                 │
+│                 │                           │                                               │ & vv.typ=='SVaLZ'                                            │
 │            0.03 │ vv.bodyCelkom*cena        │ Nekapitovaný - iné ako SVALZ                  │ !p.kapitacia && d.od|ma('jeNeodkladna') && p.typ in ['EU'] & │
-│                 │                           │                                               │ & !vv.jeSVaZL                                                │
+│                 │                           │                                               │ & vv.typ!='SVaLZ'                                            │
 │            null │ vv.bodyCelkom*CB          │ Výkony                                        │ 1                                                            │
-│            null │ vv.bodyCelkom*CBSVALZ     │ Nekapitovaný - SVALZ výkon                    │ vv.jeSVaZL                                                   │
-│            null │ vv.bodyCelkom*CB          │ Nekapitovaný - Iné ako SVALZ                  │ !vv.jeSVaZL                                                  │
+│            null │ vv.bodyCelkom*CBSVALZ     │ Nekapitovaný - SVALZ výkon                    │ vv.typ=='SVaLZ'                                              │
+│            null │ vv.bodyCelkom*CB          │ Nekapitovaný - Iné ako SVALZ                  │ vv.typ!='SVaLZ'                                              │
 │            null │ vv.bodyCelkom*CB          │ Výkony                                        │ 1                                                            │
 └─────────────────┴───────────────────────────┴───────────────────────────────────────────────┴──────────────────────────────────────────────────────────────┘
 

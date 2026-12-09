@@ -16,10 +16,6 @@
 			"label": "IPP4",
 			"value": 7.04
 		},
-		"IPPD": {
-			"label": "IPPD",
-			"value": 5
-		},
 		"LIMIT": {
 			"label": "Limit",
 			"value": 0
@@ -177,13 +173,6 @@
 			"if": "vv.kod=='IPP4'",
 			"value": null,
 			"calc": "IPP4",
-			"instruction": null
-		},
-		{
-			"label": "Pripočitateľné položky",
-			"if": "vv.kod=='IPPD'",
-			"value": null,
-			"calc": "IPPD",
 			"instruction": null
 		},
 		{

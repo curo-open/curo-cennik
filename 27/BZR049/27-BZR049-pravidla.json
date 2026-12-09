@@ -234,14 +234,14 @@
 		},
 		{
 			"label": "SVALZ výkon",
-			"if": "vv.jeSVaZL",
+			"if": "vv.typ=='SVaLZ'",
 			"value": null,
 			"calc": "vv.bodyCelkom*CBSVALZ",
 			"instruction": null
 		},
 		{
 			"label": " Iné ako SVALZ",
-			"if": "!vv.jeSVaZL",
+			"if": "vv.typ!='SVaLZ'",
 			"value": null,
 			"calc": "vv.bodyCelkom*CB",
 			"instruction": null

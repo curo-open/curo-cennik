@@ -1,5 +1,10 @@
 {
-	"params": {},
+	"params": {
+		"ZS_JZS": {
+			"label": "Základná sadzba JZS DRG",
+			"value": 3043
+		}
+	},
 	"pacient": [],
 	"vykon": [
 		{
