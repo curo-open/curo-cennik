@@ -82,6 +82,13 @@
 			"instruction": null
 		},
 		{
+			"label": "Funkčná diagnostika ",
+			"if": "vv.kod in ['5301','5316','5712','5713','5715','5716','5728','5738','5739','5742','5743','5744','5745','5746','5754']",
+			"value": null,
+			"calc": "vv.bodyCelkom*CBSVALZUSG",
+			"instruction": null
+		},
+		{
 			"label": "USG",
 			"if": "vv.kod in ['5734','5735','5736','5737','5738','5739','5740','5741','5742','5743']",
 			"value": null,

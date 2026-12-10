@@ -8,8 +8,8 @@ Autor: curo.sk
 ┌──────────────────────┬──────────────────────────────┐
 │ Názov a hodnota      │ Popis                        │
 ├──────────────────────┼──────────────────────────────┤
-│ CB = 0.0353          │ Cena bodu                    │
-│ CBO = 0.04           │ Cena bodu ostatné ŠAS výkony │
+│ CB = 0.0386          │ Cena bodu                    │
+│ CBO = 0.0433         │ Cena bodu ostatné ŠAS výkony │
 │ CBSVALZ = 0.01083    │ Cena bodu SVaLZ              │
 │ CBSVALZUSG = 0.01162 │ Cena bodu SVaLZ USG          │
 │ NCB = 0              │ Navysena cena bodu           │
@@ -26,6 +26,8 @@ Autor: curo.sk
 ┌─────────────────┬───────────────────────────┬───────────────────────────────────────────────┬──────────────────────────────────────────────────────────────┐
 │   Premenná cena │ Vzorec                    │ Popis                                         │ Podmienka                                                    │
 ├─────────────────┼───────────────────────────┼───────────────────────────────────────────────┼──────────────────────────────────────────────────────────────┤
+│         0.01025 │ vv.bodyCelkom*cena        │ Výkon 252b                                    │ vv.kod in ['252b']                                           │
+│         0.01659 │ vv.bodyCelkom*cena        │ Výkon 4571A                                   │ vv.kod in ['4571A']                                          │
 │           0.035 │ vv.bodyCelkom*cena        │ špec. elektronické výkony                     │ vv.kod in ['70','1b','1c','11a']                             │
 │            null │ vv.bodyCelkom*(CBO+NCB)   │ Výkony 60,62,63                               │ vv.kod in ['60','62','63','60r',]                            │
 │            0.02 │ vv.bodyCelkom*cena        │ ŠAS                                           │ vv.kod in ['15d']                                            │

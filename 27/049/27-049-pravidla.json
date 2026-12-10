@@ -2,11 +2,11 @@
 	"params": {
 		"CB": {
 			"label": "Cena bodu ",
-			"value": 0.038
+			"value": 0.0336
 		},
 		"CBO": {
 			"label": "Cena bodu ostatné ŠAS výkony",
-			"value": 0.0336
+			"value": 0.038
 		},
 		"CBSVALZ": {
 			"label": "Cena bodu SVaLZ",
@@ -59,10 +59,24 @@
 			"instruction": null
 		},
 		{
+			"label": "Výkon 252b",
+			"if": "vv.kod in ['252b']",
+			"value": 0.01025,
+			"calc": "vv.bodyCelkom*cena",
+			"instruction": null
+		},
+		{
+			"label": "Výkon 4571A",
+			"if": "vv.kod in ['4571A']",
+			"value": 0.01659,
+			"calc": "vv.bodyCelkom*cena",
+			"instruction": null
+		},
+		{
 			"label": "Výkon 15b - zhodnotenie odberov",
 			"if": "vv.kod in ['15b']",
 			"value": null,
-			"calc": "vv.bodyCelkom*CBO",
+			"calc": "vv.bodyCelkom*CB",
 			"instruction": null
 		},
 		{
@@ -75,8 +89,8 @@
 		{
 			"label": "Výkon 60,62,63",
 			"if": "vv.kod in ['60','62','63']",
-			"value": 0.038,
-			"calc": "vv.bodyCelkom*(cena+NCB)",
+			"value": null,
+			"calc": "vv.bodyCelkom*(CBO+NCB)",
 			"instruction": null
 		},
 		{
@@ -104,7 +118,7 @@
 			"label": "EKG - vv.603a, 15c",
 			"if": "vv.kod in ['603a','15c']",
 			"value": null,
-			"calc": "vv.bodyCelkom*(CBO+NCB)",
+			"calc": "vv.bodyCelkom*(CB+NCB)",
 			"instruction": null
 		},
 		{

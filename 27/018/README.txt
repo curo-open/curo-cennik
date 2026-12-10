@@ -37,6 +37,8 @@ Autor: curo.sk
 │            null │ IPP5                      │ Pripočitateľné položky                        │ vv.kod=='IPP5'                                               │
 │            null │ IPP6                      │ Pripočitateľné položky                        │ vv.kod=='IPP6'                                               │
 │            null │ IPP7                      │ Pripočitateľné položky                        │ vv.kod=='IPP7'                                               │
+│         0.01025 │ vv.bodyCelkom*cena        │ Výkon 252b                                    │ vv.kod in ['252b']                                           │
+│         0.01659 │ vv.bodyCelkom*cena        │ Výkon 4571A                                   │ vv.kod in ['4571A']                                          │
 │            null │ vv.bodyCelkom*(CBO+NCB)   │ Výkon 60,62,63,65                             │ vv.kod in ['60','62','63']                                   │
 │           0.029 │ vv.bodyCelkom*(cena+NCB)  │ Výkon 65,66,67                                │ vv.kod in ['65','66','67']                                   │
 │           0.035 │ vv.bodyCelkom*cena        │ Výkon 1b,11a,70                               │ vv.kod in ['1b','11a','70']                                  │

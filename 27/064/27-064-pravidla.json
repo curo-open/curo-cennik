@@ -2,11 +2,11 @@
 	"params": {
 		"CB": {
 			"label": "Cena bodu ",
-			"value": 0.0335
+			"value": 0.0305
 		},
 		"CBO": {
 			"label": "Cena bodu ostatné ŠAS výkony",
-			"value": 0.0305
+			"value": 0.0335
 		},
 		"CBP": {
 			"label": "Cena bodu preventívne výkony",
@@ -42,8 +42,8 @@
 		{
 			"label": "Výkon 60,62,63",
 			"if": "vv.kod in ['60','62','63']",
-			"value": 0.0335,
-			"calc": "vv.bodyCelkom*cena",
+			"value": null,
+			"calc": "vv.bodyCelkom*CBO",
 			"instruction": null
 		},
 		{
@@ -71,6 +71,20 @@
 			"label": "Telemedicína",
 			"if": "vv.kod in ['1b','1c','11a','70']",
 			"value": 0.035,
+			"calc": "vv.bodyCelkom*cena",
+			"instruction": null
+		},
+		{
+			"label": "Výkon 252b",
+			"if": "vv.kod in ['252b']",
+			"value": 0.01025,
+			"calc": "vv.bodyCelkom*cena",
+			"instruction": null
+		},
+		{
+			"label": "Výkon 4571A",
+			"if": "vv.kod in ['4571A']",
+			"value": 0.01659,
 			"calc": "vv.bodyCelkom*cena",
 			"instruction": null
 		},

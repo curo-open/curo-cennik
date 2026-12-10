@@ -36,6 +36,8 @@ Autor: curo.sk
 │            null │ IPP4                      │ Pripočitateľné položky                        │ vv.kod=='IPP4'                                               │
 │            null │ vv.bodyCelkom*CB          │ Výkon `60,`62,`63                             │ vv.kod in ['60','62','63']                                   │
 │           0.035 │ vv.bodyCelkom*cena        │ Elektronická komunikácia                      │ vv.kod in ['11a','1b','70','1c']                             │
+│            null │ vv.bodyCelkom*CBSVALZUSG  │ Funkčná diagnostika                           │ vv.kod in ['5301','5316','5712','5713','5715','5716','5728', │
+│                 │                           │                                               │ '5738','5739','5742','5743','5744','5745','5746','5754']     │
 │            null │ vv.bodyCelkom*CBSVALZUSG  │ USG                                           │ vv.kod in ['5734','5735','5736','5737','5738','5739','5740', │
 │                 │                           │                                               │ '5741','5742','5743']                                        │
 │            null │ vv.bodyCelkom*CBSVALZ     │ EKG                                           │ vv.kod in ['5702','5702a','15c']                             │

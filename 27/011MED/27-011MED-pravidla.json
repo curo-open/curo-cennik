@@ -2,11 +2,11 @@
 	"params": {
 		"CB": {
 			"label": "Cena bodu ",
-			"value": 0.0353
+			"value": 0.0386
 		},
 		"CBO": {
 			"label": "Cena bodu ostatné ŠAS výkony",
-			"value": 0.04
+			"value": 0.0433
 		},
 		"CBSVALZ": {
 			"label": "Cena bodu SVaLZ",
@@ -23,6 +23,20 @@
 	},
 	"pacient": [],
 	"vykon": [
+		{
+			"label": "Výkon 252b",
+			"if": "vv.kod in ['252b']",
+			"value": 0.01025,
+			"calc": "vv.bodyCelkom*cena",
+			"instruction": null
+		},
+		{
+			"label": "Výkon 4571A",
+			"if": "vv.kod in ['4571A']",
+			"value": 0.01659,
+			"calc": "vv.bodyCelkom*cena",
+			"instruction": null
+		},
 		{
 			"label": "špec. elektronické výkony",
 			"if": "vv.kod in ['70','1b','1c','11a']",

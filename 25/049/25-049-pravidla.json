@@ -69,17 +69,24 @@
 			"instruction": null
 		},
 		{
+			"label": "Funkčná diagnostika ",
+			"if": "vv.kod in ['5301','5316','5715','5716','5728','5738','5739','5742','5743']",
+			"value": null,
+			"calc": "vv.bodyCelkom*CBSVALZUSG",
+			"instruction": null
+		},
+		{
 			"label": "Echokardiografia - vv. 5744, 5745, 5746, 5746b, 5754",
 			"if": "vv.kod in ['5744','5745','5746','5746b','5754']",
-			"value": 0.009574,
-			"calc": "vv.bodyCelkom*cena",
+			"value": null,
+			"calc": "vv.bodyCelkom*CBSVALZUSG",
 			"instruction": null
 		},
 		{
 			"label": "Ergometria - vv. 5708",
 			"if": "vv.kod in ['5708']",
-			"value": 0.009574,
-			"calc": "vv.bodyCelkom*cena",
+			"value": null,
+			"calc": "vv.bodyCelkom*CBSVALZUSG",
 			"instruction": null
 		},
 		{
@@ -92,8 +99,8 @@
 		{
 			"label": "Ekg holter - vv. 5712, 5713, 5714",
 			"if": "vv.kod in ['5712','5713','5714']",
-			"value": 0.009574,
-			"calc": "vv.bodyCelkom*cena",
+			"value": null,
+			"calc": "vv.bodyCelkom*CBSVALZUSG",
 			"instruction": null
 		},
 		{

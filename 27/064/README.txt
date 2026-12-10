@@ -8,8 +8,8 @@ Autor: curo.sk
 ┌──────────────────────┬──────────────────────────────┐
 │ Názov a hodnota      │ Popis                        │
 ├──────────────────────┼──────────────────────────────┤
-│ CB = 0.0335          │ Cena bodu                    │
-│ CBO = 0.0305         │ Cena bodu ostatné ŠAS výkony │
+│ CB = 0.0305          │ Cena bodu                    │
+│ CBO = 0.0335         │ Cena bodu ostatné ŠAS výkony │
 │ CBP = 0.0455         │ Cena bodu preventívne výkony │
 │ CBSVALZ = 0.00973    │ Cena bodu SVaLZ              │
 │ CBSVALZUSG = 0.01044 │ Cena bodu SVaLZ USG          │
@@ -30,11 +30,13 @@ Autor: curo.sk
 ┌─────────────────┬───────────────────────────┬───────────────────────────────────────────────┬──────────────────────────────────────────────────────────────┐
 │   Premenná cena │ Vzorec                    │ Popis                                         │ Podmienka                                                    │
 ├─────────────────┼───────────────────────────┼───────────────────────────────────────────────┼──────────────────────────────────────────────────────────────┤
-│          0.0335 │ vv.bodyCelkom*cena        │ Výkon 60,62,63                                │ vv.kod in ['60','62','63']                                   │
+│            null │ vv.bodyCelkom*CBO         │ Výkon 60,62,63                                │ vv.kod in ['60','62','63']                                   │
 │               5 │ vv.pocet*cena             │ Výkon H0008                                   │ vv.kod in ['H0008']                                          │
 │            0.02 │ vv.bodyCelkom*cena        │ Výkon 15d                                     │ vv.kod in ['15d']                                            │
 │          0.0055 │ vv.bodyCelkom*cena        │ Výkon Ine SVALZ                               │ vv.kod in ['5330','5331','5332']                             │
 │           0.035 │ vv.bodyCelkom*cena        │ Telemedicína                                  │ vv.kod in ['1b','1c','11a','70']                             │
+│         0.01025 │ vv.bodyCelkom*cena        │ Výkon 252b                                    │ vv.kod in ['252b']                                           │
+│         0.01659 │ vv.bodyCelkom*cena        │ Výkon 4571A                                   │ vv.kod in ['4571A']                                          │
 │            10.2 │ vv.pocet*cena             │ Vyšetrenie pacienta s Covidom                 │ vv.kod in ['629b']                                           │
 │            null │ IPP4                      │ Pripočitateľné položky                        │ vv.kod=='IPP4'                                               │
 │            null │ IPP5                      │ Pripočitateľné položky                        │ vv.kod=='IPP4'                                               │

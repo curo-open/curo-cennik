@@ -16,6 +16,10 @@
 			"label": "Navysena cena bodu",
 			"value": 0
 		},
+		"CBV4571A": {
+			"label": "Cena bodu výkonu",
+			"value": 0.0158
+		},
 		"IPP1": {
 			"label": "IPP1",
 			"value": 3.5
@@ -130,10 +134,17 @@
 			"instruction": null
 		},
 		{
+			"label": "Výkon 252b",
+			"if": "vv.kod in ['252b']",
+			"value": 0.01025,
+			"calc": "vv.bodyCelkom*cena",
+			"instruction": null
+		},
+		{
 			"label": "Výkon C - reaktívny proteín ",
 			"if": "vv.kod in ['4571a','4571A']",
-			"value": 0.0158,
-			"calc": "vv.bodyCelkom*cena",
+			"value": null,
+			"calc": "vv.bodyCelkom*CBV4571A",
 			"instruction": null
 		},
 		{

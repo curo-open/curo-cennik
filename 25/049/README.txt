@@ -35,11 +35,13 @@ Autor: curo.sk
 │               5 │ vv.pocet*cena             │ Odber venóznej krvi                           │ vv.kod in ['250X']                                           │
 │            null │ vv.bodyCelkom*CB          │ Výkon 15b - vyodnotenie odberov               │ vv.kod in ['15b']                                            │
 │            null │ vv.bodyCelkom*CB          │ Výkon 60,62,63                                │ vv.kod in ['60','62','63']                                   │
-│        0.009574 │ vv.bodyCelkom*cena        │ Echokardiografia - vv. 5744, 5745, 5746, 5746 │ vv.kod in ['5744','5745','5746','5746b','5754']              │
+│            null │ vv.bodyCelkom*CBSVALZUSG  │ Funkčná diagnostika                           │ vv.kod in ['5301','5316','5715','5716','5728','5738','5739', │
+│                 │                           │                                               │ '5742','5743']                                               │
+│            null │ vv.bodyCelkom*CBSVALZUSG  │ Echokardiografia - vv. 5744, 5745, 5746, 5746 │ vv.kod in ['5744','5745','5746','5746b','5754']              │
 │                 │                           │ b, 5754                                       │                                                              │
-│        0.009574 │ vv.bodyCelkom*cena        │ Ergometria - vv. 5708                         │ vv.kod in ['5708']                                           │
+│            null │ vv.bodyCelkom*CBSVALZUSG  │ Ergometria - vv. 5708                         │ vv.kod in ['5708']                                           │
 │            null │ vv.bodyCelkom*CB          │ EKG - vv. 603a, 15c                           │ vv.kod in ['603a','15c']                                     │
-│        0.009574 │ vv.bodyCelkom*cena        │ Ekg holter - vv. 5712, 5713, 5714             │ vv.kod in ['5712','5713','5714']                             │
+│            null │ vv.bodyCelkom*CBSVALZUSG  │ Ekg holter - vv. 5712, 5713, 5714             │ vv.kod in ['5712','5713','5714']                             │
 │            null │ vv.bodyCelkom*CB          │ Výkon 65,66,67                                │ vv.kod in ['65','66','67']                                   │
 │           0.035 │ vv.bodyCelkom*cena        │ Telemedicína                                  │ vv.kod in ['1b','1c','11a','70']                             │
 │           0.026 │ vv.bodyCelkom*cena        │ Zhodnotenie rtg. dokumentácie - vv. 15d       │ vv.kod in ['15d']                                            │

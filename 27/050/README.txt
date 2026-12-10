@@ -12,6 +12,7 @@ Autor: curo.sk
 │ CBSVALZ = 0.01031 │ Cena bodu SVaLZ    │
 │ CBO = 0.0323      │ Ostatné ŠAS výkony │
 │ NCB = 0           │ Navysena cena bodu │
+│ CBV4571A = 0.0158 │ Cena bodu výkonu   │
 │ IPP1 = 3.5        │ IPP1               │
 │ IPP2 = 3          │ IPP2               │
 │ IPP3 = 2          │ IPP3               │
@@ -43,7 +44,8 @@ Autor: curo.sk
 │                 │                           │                                               │ '5741','5742','5743']                                        │
 │            null │ vv.bodyCelkom*(CBO+NCB)   │ Výkony 60,62,63                               │ vv.kod in ['60','62','63']                                   │
 │            null │ vv.bodyCelkom*CBSVALZ     │ EKG                                           │ vv.kod in ['5702','5702a','15c']                             │
-│          0.0158 │ vv.bodyCelkom*cena        │ Výkon C - reaktívny proteín                   │ vv.kod in ['4571a','4571A']                                  │
+│         0.01025 │ vv.bodyCelkom*cena        │ Výkon 252b                                    │ vv.kod in ['252b']                                           │
+│            null │ vv.bodyCelkom*CBV4571A    │ Výkon C - reaktívny proteín                   │ vv.kod in ['4571a','4571A']                                  │
 │            10.2 │ vv.pocet*cena             │ Antigénový test                               │ vv.kod in ['629b']                                           │
 │            null │ IPP1                      │ Pripočitateľné položky                        │ vv.kod=='IPP1'                                               │
 │            null │ IPP2                      │ Pripočitateľné položky                        │ vv.kod=='IPP2'                                               │
